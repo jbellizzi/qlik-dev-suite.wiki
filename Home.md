@@ -4,6 +4,8 @@ This extension is built to improve upon the development experience of Qlik Sense
 
 > Note: Dev Suite is currently in its alpha phase. It has not been thoroughly tested and there is potential to see some wonky behavior while using it. It is also worth noting that the extension so fare has only been tested on Qlik Sense February 2020 and June 2020. If you experience any issues, please submit an issues https://github.com/jbellizzi/qlik-dev-suite/issues
 
+<br/>
+
 ## Features
 
 ### Object Positioning
@@ -21,12 +23,16 @@ Alternatively, Dev Suite has a pixel mode setting so objects can be moved at the
   <img src="https://github.com/jbellizzi/qlik-dev-suite/blob/master/wiki/pixel-positioning.gif" alt="object pixel positioning">
 </p>
 
+<br/>
+
 ### Positioning with arrow keys
 Along with dragging and dropping objects around a sheet, you can also use the arrow keys to shift the object position.
 
 In grid mode, the object will be moved by 1 grid cell during an arrow press, or 2 cells with the shift key held.
 
 In pixel mode, pressing an arrow key will move the object 1 pixel in the pressed direction, or 10 pixels if holding down the shift key.
+
+<br/>
 
 ### Object resize
 Objects can also be resized without being constrained by neighboring objects, both in grid and pixel mode.
@@ -39,10 +45,14 @@ Objects can also be resized without being constrained by neighboring objects, bo
   <img src="https://github.com/jbellizzi/qlik-dev-suite/blob/master/wiki/pixel-resize.gif" alt="object pixel resize">
 </p>
 
+<br/>
+
 ### Multiselect
 With Qlik Sense Dev Suite, it is possible to select multiple elements to control. After clicking multiple objects while holing the shift key, you can move those selected objects using the arrow keys.
 
 Multiselect also allows you to select and delete multiple objects at once. You can also copy and paste multiple selected objects (CTRL + C, CTRL + V), either on the same sheet, or across different sheets.
+
+<br/>
 
 ## Using Dev Suite
 
@@ -52,11 +62,15 @@ In the application you want to use the extension, find the extension in the Cust
 
 With the extension added, you can switch between grid and pixel mode and start editing your sheet objects.
 
+<br/>
+
 ## Removing Dev Suite
 
 Since the Dev Suite extension actively syncs with the Qlik application to ensure it is installed on all sheets, you won't be able to remove the extension by just deleting the extension object. To remove it across all sheets in the app, you will need to hit the `remove dev-suite` button in the extension.
 
 After removing, you may need to refresh the page to regain the Qlik Sense default edit modes
+
+<br/>
 
 ## Roadmap
 
@@ -70,6 +84,8 @@ The first version of Dev Suite is built to address some basic sheet editing feat
 * More/Customizable grid sizes
 * Conditional hiding of sheets
 * Improved variable edit panel to including searching and quick updates
+
+<br/>
 
 ## Feedback
 
