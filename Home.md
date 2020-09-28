@@ -2,6 +2,8 @@
 
 This extension is built to improve upon the development experience of Qlik Sense native applications. See below for feature list
 
+> Note: Dev Suite is currently in its alpha phase. It has not been thoroughly tested and there is potential to see some wonky behavior while using it. It is also worth noting that the extension so fare has only been tested on Qlik Sense February 2020 and June 2020. If you experience any issues, please submit an issues https://github.com/jbellizzi/qlik-dev-suite/issues
+
 ## Features
 
 ### Object Positioning
@@ -44,4 +46,25 @@ With the extension added, you can switch between grid and pixel mode and start e
 
 ## Removing Dev Suite
 
-Since the Dev Suite extension actively syncs with the Qlik application to ensure it is installed on all sheets, you won't be able to remove the extension by just deleting the extension object. To remove it across all sheets in the app, you will need to hit the `remove dev-suite` button in the extension
+Since the Dev Suite extension actively syncs with the Qlik application to ensure it is installed on all sheets, you won't be able to remove the extension by just deleting the extension object. To remove it across all sheets in the app, you will need to hit the `remove dev-suite` button in the extension.
+
+After removing, you may need to refresh the page to regain the Qlik Sense default edit modes
+
+## Roadmap
+
+The first version of Dev Suite is built to address some basic sheet editing features in Qlik, but there are more features planned for the future, including:
+* Aligning multiple selected objects by left, right, top, bottom, center, and evenly spaced criteria
+* Move multiple objects by dragging
+* Cut multiple objects from a sheet (CTRL + X)
+* Copy formatting from one object to another
+* Improved editing control over object properties
+* Hotkeys for creating new chart objects
+* More/Customizable grid sizes
+* Conditional hiding of sheets
+* Improved variable edit panel to including searching and quick updates
+
+## Feedback
+
+If you are using Qlik Sense Dev Suite and find any errors, bugs, unexpected behavior, or features you plainly just don't like, please add an issue on the github issue tracker https://github.com/jbellizzi/qlik-dev-suite/issues.
+
+You can also add features here you would like to see in the future that may be considered to be added to the roadmap.
