@@ -11,11 +11,15 @@ When moving objects around a sheet, Qlik Sense will highlight areas where the ob
 
 Dev Suite allows for adjusting the position of sheet objects by grid cells
 
-![object grid positioning](https://github.com/jbellizzi/qlik-dev-suite/blob/master/wiki/grid-positioning.gif)
+<p align="center">
+  <img src="https://github.com/jbellizzi/qlik-dev-suite/blob/master/wiki/grid-positioning.gif" alt="object grid positioning">
+</p>
 
 Alternatively, Dev Suite has a pixel mode setting so objects can be moved at the pixel level
 
-![object pixel positioning](https://github.com/jbellizzi/qlik-dev-suite/blob/master/wiki/pixel-positioning.gif)
+<p align="center">
+  <img src="https://github.com/jbellizzi/qlik-dev-suite/blob/master/wiki/pixel-positioning.gif" alt="object pixel positioning">
+</p>
 
 ### Positioning with arrow keys
 Along with dragging and dropping objects around a sheet, you can also use the arrow keys to shift the object position.
@@ -27,9 +31,13 @@ In pixel mode, pressing an arrow key will move the object 1 pixel in the pressed
 ### Object resize
 Objects can also be resized without being constrained by neighboring objects, both in grid and pixel mode.
 
-![object grid resize](https://github.com/jbellizzi/qlik-dev-suite/blob/master/wiki/grid-resize.gif)
+<p align="center">
+  <img src="https://github.com/jbellizzi/qlik-dev-suite/blob/master/wiki/grid-resize.gif" alt="object grid resize">
+</p>
 
-![object pixel resize](https://github.com/jbellizzi/qlik-dev-suite/blob/master/wiki/pixel-resize.gif)
+<p align="center">
+  <img src="https://github.com/jbellizzi/qlik-dev-suite/blob/master/wiki/pixel-resize.gif" alt="object pixel resize">
+</p>
 
 ### Multiselect
 With Qlik Sense Dev Suite, it is possible to select multiple elements to control. After clicking multiple objects while holing the shift key, you can move those selected objects using the arrow keys.
